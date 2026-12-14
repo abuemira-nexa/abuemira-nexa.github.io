@@ -1041,3 +1041,32 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
   *,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}
   .section-reveal{opacity:1 !important;transform:none !important}
 }
+
+/* ── AI CFO HUB (founder product) ── */
+.hero-hub-badge{display:inline-flex;align-items:center;gap:7px;background:rgba(212,168,67,.13);border:1px solid rgba(212,168,67,.4);border-radius:8px;padding:6px 12px;font-size:11px;font-weight:700;color:var(--gold-lt);text-decoration:none;white-space:nowrap;transition:background .2s,border-color .2s}
+.hero-hub-badge:hover{background:rgba(212,168,67,.22);border-color:rgba(212,168,67,.6)}
+.hero-hub-badge .ic{color:var(--gold);font-size:13px}
+.exp-logo-icon{display:flex;align-items:center;justify-content:center;color:var(--teal);font-size:20px;background:var(--teal-light)}
+.hub-lede{font-size:14px;color:var(--gray-600);line-height:1.72;max-width:760px;margin:-18px 0 28px}
+.hub-meta{text-align:center;font-size:12px;font-weight:600;color:var(--gray-600);margin-top:24px}
+.hub-cta{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:16px}
+.hub-btn-outline{display:inline-flex;align-items:center;gap:7px;background:transparent;color:var(--teal);font-family:"Sora",sans-serif;font-size:13px;font-weight:700;padding:12px 24px;border-radius:var(--r);border:1px solid var(--teal);transition:all .2s;text-decoration:none}
+.hub-btn-outline:hover{background:var(--teal-light);transform:translateY(-1px)}
+[data-theme="dark"] .hub-btn-outline{color:var(--teal-mid);border-color:var(--teal-mid)}
+[data-theme="dark"] .hub-btn-outline:hover{background:rgba(1,126,132,.15)}
+[data-theme="dark"] .exp-logo-icon{background:rgba(1,126,132,.15);border-color:#1a2e47}
+
+/* ── NAV: keep links on one line between the hamburger breakpoint and wide desktop ── */
+.nav-links a{white-space:nowrap}
+@media(min-width:901px) and (max-width:1320px){
+  .nav{padding:0 20px}
+  .nav-links a{padding:6px 8px;font-size:11.5px}
+  .nav-controls{margin-left:6px}
+  [data-lang="ar"] .nav-controls{margin-left:0;margin-right:6px}
+}
+@media(min-width:901px) and (max-width:1140px){
+  .nav-brand{font-size:0;gap:8px}
+  .nav-brand-dot{display:none}
+  .nav-links a{padding:6px 7px;font-size:11px}
+  .nav-links{gap:0}
+}
