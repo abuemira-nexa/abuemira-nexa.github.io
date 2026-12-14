@@ -61,6 +61,7 @@ document.addEventListener("DOMContentLoaded", () => {
       ['contact',      'Get in Touch',       'تواصل معي',      "Let's Work <span>Together</span>",                                 'هل أنت مستعد؟ — <span>تحدث معي اليوم</span>'],
       ['case-studies', 'Deep Dives',         'دراسات معمقة',   'Featured <span>Case Studies</span>',                               'دراسات حالة <span>مختارة</span>'],
       ['blog',         'Thought Leadership', 'مقالات مهنية',   'Latest <span>Articles</span>',                                     'أحدث <span>المقالات</span>'],
+      ['ai-cfo-hub',   'Founder · Live product', 'مؤسس · منتج متاح الآن', 'AI CFO Hub — <span>financial intelligence</span> for CFOs', 'AI CFO Hub — <span>ذكاء مالي</span> للمديرين الماليين'],
     ]
   };
   function applyLang(lang) {
@@ -401,7 +402,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const expCos   = document.querySelectorAll('.exp-co');
     const expDescs = document.querySelectorAll('.exp-desc');
     const expDates = document.querySelectorAll('.exp-date');
-    [['Mar 2024 – Present','مارس 2024 – حتى الآن'],
+    [['Oct 2026 – Present','أكتوبر 2026 – حتى الآن'],
+     ['Mar 2024 – Present','مارس 2024 – حتى الآن'],
      ['Jan 2023 – Sep 2024','يناير 2023 – سبتمبر 2024'],
      ['Feb 2021 – Jan 2023','فبراير 2021 – يناير 2023'],
      ['May 2019 – Feb 2021','مايو 2019 – فبراير 2021'],
@@ -409,7 +411,8 @@ document.addEventListener("DOMContentLoaded", () => {
      ['Aug 2015 – Feb 2019','أغسطس 2015 – فبراير 2019'],
      ['Nov 2013 – Aug 2015','نوفمبر 2013 – أغسطس 2015']]
       .forEach(([en,ar],i) => { if(expDates[i]) t(expDates[i], en, ar); });
-    [['COO (Chief Operating Officer) & Co-Founder','الرئيس التنفيذي للعمليات ومؤسس مشارك'],
+    [['Founder','المؤسس'],
+     ['COO (Chief Operating Officer) & Co-Founder','الرئيس التنفيذي للعمليات ومؤسس مشارك'],
      ['ERP Consultant | Product Owner','استشاري ERP | مدير المنتج'],
      ['Odoo Functional Consultant','استشاري تنفيذ أودو'],
      ['ERP Implementation Consultant','استشاري تطبيق ERP'],
@@ -417,7 +420,15 @@ document.addEventListener("DOMContentLoaded", () => {
      ['Chief Accountant','رئيس الحسابات'],
      ['General Accountant','محاسب عام']]
       .forEach(([en,ar],i) => { if(expRoles[i]) t(expRoles[i], en, ar); });
-    const exp1Bullets = document.querySelectorAll('.exp-item:first-child .exp-bullets li');
+    const hubBullets = document.querySelectorAll('.exp-item:first-child .exp-bullets li');
+    [['Built and launched AI CFO Hub, a financial intelligence product for CFOs, accountants and Odoo partners',
+      'بناء وإطلاق AI CFO Hub، منتج ذكاء مالي للمديرين الماليين والمحاسبين وشركاء أودو'],
+     ['Read-only Odoo connector plus Excel / CSV / PDF import, with statements that tie to the general ledger',
+      'ربط مع أودو للقراءة فقط، واستيراد من Excel / CSV / PDF، وقوائم تطابق دفتر الأستاذ'],
+     ['Rule-based engine computes every figure; AI writes the CFO commentary only',
+      'محرك بقواعد ثابتة يحسب كل رقم، والذكاء الاصطناعي يكتب تعليق المدير المالي فقط']]
+      .forEach(([en,ar],i) => { if(hubBullets[i]) t(hubBullets[i], en, ar); });
+    const exp1Bullets = document.querySelectorAll('.exp-item:nth-child(2) .exp-bullets li');
     [['Co-founded and scaled Nexa into a recognised Official Odoo Partner, defining corporate strategy, service portfolio, and go-to-market positioning for expansion across MENA',
       'شاركت في تأسيس نيكسا وتطويرها إلى شريك أودو رسمي معترف به، مع تحديد الاستراتيجية المؤسسية وحقيبة الخدمات وخطط التوسع في الشرق الأوسط وشمال أفريقيا'],
      ['Directed end-to-end Odoo ERP project lifecycles and internal SOPs, ensuring on-time, on-scope, and on-budget delivery across all client engagements',
@@ -433,7 +444,7 @@ document.addEventListener("DOMContentLoaded", () => {
      ['Oversaw change management and user training, personally delivering key sessions to ensure operational continuity and ROI',
       'الإشراف على إدارة التغيير وتدريب المستخدمين مع تقديم جلسات رئيسية شخصياً لضمان استمرارية العمل وتحقيق العائد على الاستثمار']]
       .forEach(([en,ar],i) => { if(exp1Bullets[i]) t(exp1Bullets[i], en, ar); });
-    const exp2Bullets = document.querySelectorAll('.exp-item:nth-child(2) .exp-bullets li');
+    const exp2Bullets = document.querySelectorAll('.exp-item:nth-child(3) .exp-bullets li');
     [['Gathered and documented business requirements; translated them into 50+ functional specifications for Odoo implementations',
       'جمع وتوثيق متطلبات الأعمال وترجمتها إلى أكثر من 50 مواصفة وظيفية لتطبيقات أودو'],
      ['Performed advanced configuration, Studio customizations, and data migration across 30+ client engagements',
@@ -602,6 +613,7 @@ document.addEventListener("DOMContentLoaded", () => {
     /* ── HERO BADGE ── */
     t(document.querySelector('.hero-nexa-text'), 'COO @ Nexa Solutions', AR ? 'الرئيس التنفيذي للعمليات @ نيكسا تكنولوجي' : 'COO @ Nexa Solutions');
     t(document.querySelector('.hero-nexa-sub'), 'Odoo Official Partner', AR ? 'شريك أودو الرسمي' : 'Odoo Official Partner');
+    t(document.querySelector('.hero-hub-text'), 'Founder, AI CFO Hub', 'مؤسس AI CFO Hub');
 
     /* ── HERO META ── */
     const heroMetas = document.querySelectorAll('.hm');
@@ -633,6 +645,8 @@ document.addEventListener("DOMContentLoaded", () => {
           'Cost Analysis':'تحليل التكاليف','Payroll':'كشوف الرواتب',
           'Budget Variance':'انحراف الميزانية','Customs':'الجمارك',
           'Journal Entries':'القيود اليومية','Bank Reconciliation':'المطابقة البنكية',
+          'Founder':'مؤسس','Product':'منتج','FP&A':'التخطيط والتحليل المالي',
+          'Odoo 12–20':'أودو 12–20','AI':'الذكاء الاصطناعي',
         };
         if (AR && map[tag.textContent.trim()]) tag.textContent = map[tag.textContent.trim()];
         else if (!AR) {
@@ -732,6 +746,10 @@ document.addEventListener("DOMContentLoaded", () => {
     // Apply data-en / data-ar to all new Tab 4 elements
     document.querySelectorAll('[data-en][data-ar]').forEach(el => {
       el.textContent = AR ? el.getAttribute('data-ar') : el.getAttribute('data-en');
+    });
+    // Language-specific external links (e.g. aicfohub.app/en <-> /ar)
+    document.querySelectorAll('[data-href-en][data-href-ar]').forEach(a => {
+      a.href = AR ? a.dataset.hrefAr : a.dataset.hrefEn;
     });
     // Update specific Tab 4 labels
     const countryInfo = document.getElementById('subCountryInfo');
@@ -1672,6 +1690,7 @@ document.addEventListener("DOMContentLoaded", () => {
     {href:'#roi',icon:'💰',label:'ROI Calc'},
     {href:'#about',icon:'👤',label:'About'},
     {href:'#nexa',icon:'🏢',label:'Nexa'},
+    {href:'#ai-cfo-hub',icon:'📊',label:'AI CFO Hub'},
     {href:'#services',icon:'⚙️',label:'Services'},
     {href:'#experience',icon:'💼',label:'Experience'},
     {href:'#projects',icon:'📁',label:'Projects'},
